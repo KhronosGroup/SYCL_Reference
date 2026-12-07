@@ -311,7 +311,7 @@ using ``sycl::handler::depends_on`` for the implicit command group.
                           const KernelType& kernelFunc);
 
   template <typename KernelName, typename KernelType>
-  esycl::vent single_task(const std::vector<sycl::event>& depEvents,
+  sycl::event single_task(const std::vector<sycl::event>& depEvents,
                           const KernelType& kernelFunc);
 
 .. rubric:: Example
